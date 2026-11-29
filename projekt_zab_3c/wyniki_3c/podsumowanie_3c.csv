@@ -1,0 +1,4 @@
+scenariusz,δ,|δ| / sd CHG(TRT=1)
+MAR (δ=0),0.0,0.0
+"MNAR: punkt krytyczny, δ w TRT=1",-0.6707683553464663,0.35710567922522163
+"MNAR: punkt krytyczny, δ w TRT=2",0.44740315364681243,0.2381898397517969

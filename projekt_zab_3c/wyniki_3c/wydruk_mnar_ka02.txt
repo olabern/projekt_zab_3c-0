@@ -1,0 +1,105 @@
+WORK_DIR: /home/claude/projekt_zab_3c | Colab: False
+n = 805, braki y_t2 = 227 (28.2%)
+       n  braki  sr_chg  sd_chg  % braków
+trt                                      
+1    380     85  0.5839  1.8783   22.3684
+2    425    142  0.0717  2.8045   33.4118
+             moje (δ=0)               część 3b              
+               estimate     se      p estimate     se      p
+parametr                                                    
+trt=1            0.5384 0.1973 0.0066   0.5384 0.1973 0.0066
+LSM diff 1-2     0.5384 0.1973 0.0066   0.5384 0.1973 0.0066
+
+Zgodność z częścią 3b: TAK
+  delta  estimate     se  ci_low  ci_high      p    decyzja
+ 0.0000    0.5384 0.1973  0.1508   0.9260 0.0066    istotny
+-0.1000    0.5161 0.1973  0.1284   0.9037 0.0092    istotny
+-0.2000    0.4937 0.1974  0.1060   0.8815 0.0127    istotny
+-0.3000    0.4714 0.1974  0.0836   0.8593 0.0173    istotny
+-0.4000    0.4491 0.1975  0.0611   0.8371 0.0234    istotny
+-0.5000    0.4268 0.1976  0.0386   0.8150 0.0313    istotny
+-0.6000    0.4045 0.1977  0.0160   0.7929 0.0413    istotny
+-0.7000    0.3821 0.1979 -0.0066   0.7709 0.0540 nieistotny
+-0.8000    0.3598 0.1981 -0.0293   0.7489 0.0698 nieistotny
+-0.9000    0.3375 0.1982 -0.0519   0.7269 0.0893 nieistotny
+-1.0000    0.3152 0.1984 -0.0747   0.7050 0.1128 nieistotny
+-1.1000    0.2928 0.1987 -0.0974   0.6831 0.1411 nieistotny
+-1.2000    0.2705 0.1989 -0.1202   0.6613 0.1744 nieistotny
+-1.3000    0.2482 0.1992 -0.1431   0.6395 0.2133 nieistotny
+-1.4000    0.2259 0.1995 -0.1660   0.6177 0.2580 nieistotny
+-1.5000    0.2036 0.1998 -0.1889   0.5960 0.3087 nieistotny
+-1.6000    0.1812 0.2001 -0.2118   0.5743 0.3655 nieistotny
+-1.7000    0.1589 0.2004 -0.2348   0.5526 0.4282 nieistotny
+-1.8000    0.1366 0.2008 -0.2579   0.5310 0.4967 nieistotny
+-1.9000    0.1143 0.2012 -0.2810   0.5095 0.5703 nieistotny
+-2.0000    0.0919 0.2016 -0.3041   0.4879 0.6485 nieistotny
+Siatka: ostatnie istotne δ = -0.6, pierwsze nieistotne δ = -0.7
+
+PUNKT KRYTYCZNY δ* = -0.6708
+przy δ*: efekt = 0.3887, SE = 0.1978, 95% CI [-0.0000; 0.7773], p = 0.0500
+
+Nachylenie d(efekt)/dδ = 0.2232  (oczekiwane ≈ udział brakujących w TRT=1 = 0.2237)
+Efekt przy MAR = 0.5384  ->  δ* ≈ -(efekt − 1,96·SE)/nachylenie (grube sprawdzenie): -0.679
+                                      wartość
+δ*                                    -0.6708
+sd CHG, TRT=1 (obserwowane)            1.8783
+|δ*| / sd CHG (TRT=1)                  0.3571
+obserwowana średnia CHG, TRT=1         0.5839
+średnia CHG brakujących TRT=1, MAR     0.5267
+średnia CHG brakujących TRT=1, po δ*  -0.1441
+średnia CHG, TRT=2 (obserwowane)       0.0717
+          δ*
+2012 -0.6708
+1    -0.6743
+2    -0.6872
+3    -0.7356
+4    -0.6753
+5    -0.6751
+6    -0.7187
+7    -0.6647
+
+średnia δ* = -0.688, sd = 0.026, zakres [-0.736; -0.665]
+d1=-0.7, d2=0, grupa=1: efekt 0.382134 vs 0.382134 | p 0.054011 vs 0.054011
+d1=0, d2=0.5, grupa=2: efekt 0.370578 vs 0.370578 | p 0.061422 vs 0.061422
+d1=-0.4, d2=-0.4, grupa=all: efekt 0.583355 vs 0.583355 | p 0.003320 vs 0.003320
+Walidacja przesun() – OK
+ delta2  estimate     se  ci_low  ci_high      p    decyzja
+ 0.0000    0.5384 0.1973  0.1508   0.9260 0.0066    istotny
+ 0.1000    0.5048 0.1973  0.1172   0.8925 0.0108    istotny
+ 0.2000    0.4713 0.1974  0.0835   0.8590 0.0173    istotny
+ 0.3000    0.4377 0.1975  0.0498   0.8256 0.0271    istotny
+ 0.4000    0.4041 0.1976  0.0160   0.7923 0.0413    istotny
+ 0.5000    0.3706 0.1977 -0.0178   0.7590 0.0614 nieistotny
+ 0.6000    0.3370 0.1979 -0.0517   0.7257 0.0891 nieistotny
+ 0.7000    0.3035 0.1981 -0.0856   0.6925 0.1261 nieistotny
+ 0.8000    0.2699 0.1983 -0.1196   0.6594 0.1740 nieistotny
+ 0.9000    0.2363 0.1985 -0.1537   0.6263 0.2344 nieistotny
+ 1.0000    0.2028 0.1988 -0.1878   0.5933 0.3083 nieistotny
+ 1.1000    0.1692 0.1991 -0.2220   0.5604 0.3959 nieistotny
+ 1.2000    0.1356 0.1995 -0.2562   0.5275 0.4968 nieistotny
+ 1.3000    0.1021 0.1998 -0.2905   0.4946 0.6097 nieistotny
+ 1.4000    0.0685 0.2002 -0.3248   0.4618 0.7324 nieistotny
+ 1.5000    0.0349 0.2007 -0.3592   0.4291 0.8618 nieistotny
+ 1.6000    0.0014 0.2011 -0.3937   0.3964 0.9945 nieistotny
+ 1.7000   -0.0322 0.2016 -0.4282   0.3638 0.8732 nieistotny
+ 1.8000   -0.0657 0.2021 -0.4627   0.3313 0.7451 nieistotny
+ 1.9000   -0.0993 0.2026 -0.4974   0.2987 0.6243 nieistotny
+ 2.0000   -0.1329 0.2032 -0.5320   0.2663 0.5135 nieistotny
+
+Punkt krytyczny wariantu A (δ w TRT=2): δ2* = 0.4474
+
+Wariant B (to samo δ w obu grupach):
+  delta   lsm1    lsm2   diff     se      p
+ 0.0000 0.5838  0.0454 0.5384 0.1973 0.0066
+-0.4000 0.4947 -0.0886 0.5834 0.1978 0.0033
+-0.8000 0.4057 -0.2226 0.6283 0.1990 0.0017
+-1.2000 0.3166 -0.3567 0.6733 0.2010 0.0009
+-1.6000 0.2276 -0.4907 0.7182 0.2038 0.0005
+-2.0000 0.1385 -0.6247 0.7632 0.2073 0.0003
+                                       δ  |δ| / sd CHG(TRT=1)
+scenariusz                                                   
+MAR (δ=0)                         0.0000               0.0000
+MNAR: punkt krytyczny, δ w TRT=1 -0.6708               0.3571
+MNAR: punkt krytyczny, δ w TRT=2  0.4474               0.2382
+
+Zapisane pliki: ['mapa_p_delta1_delta2.csv', 'plausibility_delta.csv', 'podsumowanie_3c.csv', 'tipping_obie_grupy.csv', 'tipping_trt1.csv', 'tipping_trt2.csv', 'tipping_ziarna.csv', 'w_mapa_delta1_delta2.png', 'w_tipping_trt1.png', 'wydruk_mnar_ka02.txt']
